@@ -54,5 +54,11 @@ pip install -r requirements.txt
 ```bash
 GOOGLE_API_KEY=your_google_api_key
 ```
+#### Hot to Run the Application 
+
+### Run Streamlit Application 
+```bash
+streamlit run sqlllm.py
+```
 
 
